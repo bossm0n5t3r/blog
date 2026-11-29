@@ -147,6 +147,9 @@ td {
 table {
   border-collapse: collapse;
   margin: 1rem 0;
+}
+
+table:not(.highlight table) {
   font-size: 0.9em;
 }
 
@@ -159,16 +162,20 @@ main > table {
 table td,
 table th {
   border: 1px solid;
+}
+
+table:not(.highlight table) td,
+table:not(.highlight table) th {
   word-break: keep-all;
   overflow-wrap: anywhere;
   vertical-align: top;
 }
 
-table th {
+table:not(.highlight table) th {
   white-space: nowrap;
 }
 
-table td code {
+table:not(.highlight table) td code {
   white-space: nowrap;
 }
 
