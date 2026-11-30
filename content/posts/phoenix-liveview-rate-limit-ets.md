@@ -16,7 +16,7 @@ tags = [
 ]
 categories = [
   "backend",
-  "elixir",
+  "Elixir",
   "phoenix"
 ]
 series = []

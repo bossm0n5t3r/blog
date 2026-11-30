@@ -2,8 +2,8 @@
 date = 2023-07-30T03:00:00+09:00
 title = "macOS 어디에서든 단축키로 터미널 실행하기"
 authors = ["Ji-Hoon Kim"]
-tags = ["macOS", "terminal"]
-categories = ["macOS", "terminal"]
+tags = ["macOS", "Terminal"]
+categories = ["macOS", "Terminal"]
 +++
 
 ![main.jpeg](/images/posts/setup-mac-os-terminal-keyboard-shortcut/main.jpeg)

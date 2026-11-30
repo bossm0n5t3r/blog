@@ -2,8 +2,8 @@
 date = 2025-05-29T21:00:00+09:00
 title = "KotlinConf 2025 키노트 주요 발표 내용 총정리"
 authors = ["Ji-Hoon Kim"]
-tags = ["kotlin", "kotlinconf", "2025", "keynote", "summary"]
-categories = ["kotlin", "kotlinconf", "2025", "keynote", "summary"]
+tags = ["Kotlin", "kotlinconf", "2025", "keynote", "summary"]
+categories = ["Kotlin", "kotlinconf", "2025", "keynote", "summary"]
 series = ["kotlin", "kotlinconf", "2025", "keynote", "summary"]
 +++
 

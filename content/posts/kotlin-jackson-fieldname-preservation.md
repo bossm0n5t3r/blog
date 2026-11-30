@@ -2,7 +2,7 @@
 date = 2025-12-21T19:00:00+09:00
 title = "Kotlin 에서 Jackson 필드명 보존하기"
 authors = ["Ji-Hoon Kim"]
-tags = ["kotlin", "jackson", "jackson-module-kotlin", "serialization", "json"]
+tags = ["Kotlin", "jackson", "jackson-module-kotlin", "serialization", "JSON"]
 categories = ["Kotlin", "Jackson", "Serialization"]
 series = ["Serialization"]
 +++

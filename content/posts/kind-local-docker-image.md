@@ -2,8 +2,8 @@
 date = 2025-11-23T19:00:00+09:00
 title = "Kind에서 로컬 Docker 이미지를 사용하는 방법 완벽 정리"
 authors = ["Ji-Hoon Kim"]
-tags = ["docker", "kubernetes", "k8s", "kind"]
-categories = ["docker", "kubernetes", "k8s", "kind"]
+tags = ["Docker", "kubernetes", "k8s", "kind"]
+categories = ["Docker", "kubernetes", "k8s", "kind"]
 series = ["kind"]
 +++
 

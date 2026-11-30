@@ -2,8 +2,8 @@
 date = 2025-07-11T03:00:00+09:00
 title = "Koog 라이브러리로 MCP 서버 연결하기: Kotlin 기반 AI 에이전트 개발 가이드"
 authors = ["Ji-Hoon Kim"]
-tags = ["kotlin", "koog", "mcp"]
-categories = ["kotlin", "koog", "mcp"]
+tags = ["Kotlin", "koog", "mcp"]
+categories = ["Kotlin", "koog", "mcp"]
 series = ["kotlin", "koog", "mcp"]
 +++
 

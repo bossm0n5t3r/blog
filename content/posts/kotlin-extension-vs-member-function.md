@@ -2,7 +2,7 @@
 date = 2026-03-06T20:00:00+09:00
 title = "Kotlin 멤버 함수와 확장 함수의 동작 방식 차이 및 내부 원리"
 authors = ["Ji-Hoon Kim"]
-tags = ["kotlin", "extension-function", "member-function", "static-binding", "dynamic-binding", "oop", "shadowing"]
+tags = ["Kotlin", "extension-function", "member-function", "static-binding", "dynamic-binding", "oop", "shadowing"]
 categories = ["Kotlin", "Language Features"]
 series = ["Kotlin Deep Dive"]
 +++

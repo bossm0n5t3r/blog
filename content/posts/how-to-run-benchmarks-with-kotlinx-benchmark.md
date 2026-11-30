@@ -2,8 +2,8 @@
 date = 2025-07-05T19:00:00+09:00
 title = "How to Run Benchmarks with kotlinx.benchmark"
 authors = ["Ji-Hoon Kim"]
-tags = ["kotlin", "benchmark"]
-categories = ["kotlin", "benchmark"]
+tags = ["Kotlin", "benchmark"]
+categories = ["Kotlin", "benchmark"]
 series = ["kotlin", "benchmark"]
 +++
 

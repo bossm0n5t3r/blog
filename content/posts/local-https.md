@@ -2,8 +2,8 @@
 date = 2023-10-14T12:00:00+09:00
 title = "로컬 개발에서 HTTPS를 사용하는 방법"
 authors = ["Ji-Hoon Kim"]
-tags = ["localhost", "https", "ngrok", "ssh-portforwarding", "spring-boot"]
-categories = ["localhost", "https", "ngrok", "ssh-portforwarding", "spring-boot"]
+tags = ["localhost", "https", "ngrok", "ssh-portforwarding", "Spring Boot"]
+categories = ["localhost", "https", "ngrok", "ssh-portforwarding", "Spring Boot"]
 +++
 
 ## 개요
