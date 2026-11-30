@@ -1,0 +1,6 @@
+{{- $js := resources.Get "presentation/presentation.ts" | js.Build (dict "minify" true) | fingerprint -}}
+<script
+  src="{{ $js.RelPermalink }}"
+  integrity="{{ $js.Data.Integrity }}"
+  defer
+></script>

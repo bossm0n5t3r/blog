@@ -1,0 +1,131 @@
+/* Loaded after main.css and the Reveal theme, so blog styles that leak into
+   the deck are reset here. Reveal uses <body> as the viewport and
+   .reveal-viewport only resets its margin. */
+html.presentation-mode body {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reveal table {
+  margin: auto;
+}
+
+.reveal table th,
+.reveal table td {
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  line-height: 1.4;
+}
+
+.reveal .code-copy-button {
+  display: none;
+}
+
+:root {
+  --r-main-font:
+    system-ui, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo',
+    'Noto Sans KR', sans-serif;
+  --r-heading-font: var(--r-main-font);
+  --r-heading-text-transform: none;
+  --r-main-font-size: 36px;
+}
+
+.reveal .slides section {
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+.reveal .slides .presentation-title {
+  text-align: center;
+}
+
+.reveal h1 {
+  font-size: 1.8em;
+}
+
+.reveal h2 {
+  font-size: 1.45em;
+}
+
+.reveal h3 {
+  font-size: 1.15em;
+}
+
+.reveal img {
+  max-height: 470px;
+  object-fit: contain;
+}
+
+.reveal table {
+  font-size: 0.8em;
+}
+
+/* Chroma (noClasses + lineNumbersInTable) renders line numbers and code as
+   separate <pre> elements in a class-less table, so undo Reveal's pre styles
+   and the table reset above. */
+.reveal .highlight {
+  width: 100%;
+  font-size: 0.52em;
+}
+
+.reveal .highlight > div {
+  max-height: 480px;
+  overflow: auto;
+  border-radius: 6px;
+}
+
+.reveal .highlight table {
+  width: 100%;
+  margin: 0;
+  font-size: 1em;
+}
+
+.reveal .highlight td {
+  padding: 0;
+  border: 0;
+  vertical-align: top;
+}
+
+.reveal .highlight pre {
+  width: auto;
+  margin: 0;
+  box-shadow: none;
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+.reveal .highlight pre code {
+  max-height: none;
+  overflow: visible;
+}
+
+.reveal .highlight td:first-child pre {
+  padding-right: 0.8em;
+  user-select: none;
+}
+
+.presentation-exit {
+  position: fixed;
+  z-index: 50;
+  top: 12px;
+  left: 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #222;
+  color: #fff;
+  font:
+    14px system-ui,
+    sans-serif;
+  text-decoration: none;
+}
+
+.presentation-exit:focus-visible {
+  outline: 3px solid #4da3ff;
+}
+
+@media print {
+  .presentation-exit {
+    display: none !important;
+  }
+}

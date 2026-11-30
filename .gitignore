@@ -22,3 +22,6 @@ node_modules/
 
 # .env
 .env
+
+# reveal.js files copied by scripts/prepare-presentation.ts
+/static/vendor/reveal/

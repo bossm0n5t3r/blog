@@ -5,10 +5,13 @@
   "main": "index.js",
   "scripts": {
     "summary": "tsx scripts/generate-summaries.ts",
+    "postinstall": "tsx scripts/prepare-presentation.ts",
+    "presentation:prepare": "tsx scripts/prepare-presentation.ts",
     "dev": "hugo server -D",
     "build": "hugo --gc --minify && pagefind --site public",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
     "clean": "rm -rf public resources .hugo_build.lock"
   },
   "keywords": [],
@@ -27,6 +30,7 @@
   },
   "dependencies": {
     "dotenv": "^17.4.2",
-    "openai": "^6.49.0"
+    "openai": "^6.49.0",
+    "reveal.js": "6.0.2"
   }
 }

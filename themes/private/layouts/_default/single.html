@@ -1,4 +1,5 @@
 {{ define "main" }}
+  {{ $presentation := eq .Params.presentation true }}
   <h1>{{ .Title }}</h1>
 
   {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
@@ -13,12 +14,27 @@
       >Last modified: {{ $lastmodHuman }}</time
     >
   {{ end }}
+  {{ if $presentation }}{{ partial "presentation/button.html" . }}{{ end }}
   {{ partial "ai-summary.html" . }}
 
   {{ .TableOfContents }}
+  {{ if $presentation }}
+    {{ $css := resources.Get "presentation/presentation.css" | minify | fingerprint }}
+    <span
+      hidden
+      data-presentation="start"
+      data-title="{{ .Title }}"
+      data-description="{{ .Description }}"
+      data-site-title="{{ site.Title }}"
+      data-reveal-base="{{ "vendor/reveal/" | relURL }}"
+      data-css="{{ $css.RelPermalink }}"
+    ></span>
+  {{ end }}
   {{ .Content }}
+  {{ if $presentation }}<span hidden data-presentation="end"></span>{{ end }}
   {{ partial "terms.html" (dict "taxonomy" "categories" "page" .) }}
   {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
   {{ partial "posts/math.html" . }}
+  {{ if $presentation }}{{ partial "presentation/script.html" . }}{{ end }}
   {{ partial "posts/giscus.html" . }}
 {{ end }}

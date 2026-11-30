@@ -1,0 +1,20 @@
+{{- if eq .Params.presentation true -}}
+  <script>
+    if (new URLSearchParams(location.search).get('presentation') === 'true') {
+      document.documentElement.classList.add('presentation-mode');
+    }
+  </script>
+  <style>
+    html.presentation-mode body > header,
+    html.presentation-mode body > main,
+    html.presentation-mode body > footer {
+      display: none;
+    }
+    html.presentation-mode .reveal:not(.ready) {
+      visibility: hidden;
+    }
+    html:not(.presentation-mode) aside.notes {
+      display: none;
+    }
+  </style>
+{{- end -}}
