@@ -136,6 +136,32 @@ declare const RevealNotes: typeof RevealNotesType;
     }
   });
 
+  const SLIDE_WIDTH = 1280;
+  const SLIDE_HEIGHT = 720;
+  // Reveal clips content taller than the canvas, so shrink overflowing slides.
+  // Slide styles use em units, so text, tables and code scale together.
+  const FIT_MIN_SCALE = 0.7;
+  const FIT_STEP = 0.05;
+  const fitSlides = () => {
+    for (const section of slides.querySelectorAll<HTMLElement>(
+      ':scope > section',
+    )) {
+      // Slides outside the view distance are display: none and measure as 0.
+      const { display } = section.style;
+      section.style.display = 'block';
+      section.style.removeProperty('font-size');
+      let scale = 1;
+      while (section.scrollHeight > SLIDE_HEIGHT && scale > FIT_MIN_SCALE) {
+        scale = Math.max(
+          FIT_MIN_SCALE,
+          Math.round((scale - FIT_STEP) * 100) / 100,
+        );
+        section.style.fontSize = `${scale}em`;
+      }
+      section.style.display = display;
+    }
+  };
+
   Promise.all([
     // Stylesheets apply in DOM order: presentation.css must come last.
     loadCSS(`${revealBase}dist/reveal.css`),
@@ -153,8 +179,8 @@ declare const RevealNotes: typeof RevealNotesType;
         progress: true,
         slideNumber: 'c/t',
         center: true,
-        width: 1280,
-        height: 720,
+        width: SLIDE_WIDTH,
+        height: SLIDE_HEIGHT,
         margin: 0.08,
         transition: 'slide',
         plugins: [RevealNotes],
@@ -179,7 +205,10 @@ declare const RevealNotes: typeof RevealNotesType;
       }),
     )
     .then(() => document.fonts?.ready)
-    .then(() => Reveal.layout())
+    .then(() => {
+      fitSlides();
+      Reveal.layout();
+    })
     .catch((error: unknown) => {
       console.error(error);
       window.location.replace(exitURL);

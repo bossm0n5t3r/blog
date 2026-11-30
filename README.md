@@ -57,6 +57,7 @@ presentation = true
 - 최상위 `---`가 슬라이드 경계가 된다. `---` 앞뒤에 빈 줄이 없으면 앞 문단이 제목(`<h2>`)이 되어 경계가 사라진다.
 - 각주(`#fn:1`)와 본문 앵커(`#heading`) 링크는 슬라이드 URL(`#/2`)과 충돌하므로 발표용 글에서는 피한다.
 - 발표자 노트: `<aside class="notes">...</aside>` (블로그 화면에서는 숨겨지지만 HTML 소스에는 포함된다)
+- 슬라이드 높이(720px)를 넘는 내용은 글꼴을 최대 70%까지 자동으로 줄인다. 그래도 넘치면 잘리므로 `---`로 슬라이드를 나눈다.
 
 reveal.js 파일은 `pnpm install` 시 `postinstall`이 `static/vendor/reveal/`로 복사한다(gitignore).
 
