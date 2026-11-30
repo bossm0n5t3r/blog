@@ -40,6 +40,28 @@ FORCE_SUMMARY=1 pnpm summary
 OPENAI_API_KEY=sk-...
 ```
 
+### Presentation
+
+front matter에 `presentation = true`를 추가하면 해당 글을 `reveal.js` 발표 화면으로 볼 수 있다.
+
+```toml
++++
+title = "..."
+presentation = true
++++
+```
+
+- 진입: 글의 `|> Presentation` 링크, `P` 키(`ㅔ`도 동작), 또는 `?presentation=true`
+- 종료: `Esc` 또는 좌상단 Exit
+- 발표자 화면: `S` / PDF: `?presentation=true&print-pdf`에서 인쇄
+- 최상위 `---`가 슬라이드 경계가 된다. `---` 앞뒤에 빈 줄이 없으면 앞 문단이 제목(`<h2>`)이 되어 경계가 사라진다.
+- 각주(`#fn:1`)와 본문 앵커(`#heading`) 링크는 슬라이드 URL(`#/2`)과 충돌하므로 발표용 글에서는 피한다.
+- 발표자 노트: `<aside class="notes">...</aside>` (블로그 화면에서는 숨겨지지만 HTML 소스에는 포함된다)
+
+reveal.js 파일은 `pnpm install` 시 `postinstall`이 `static/vendor/reveal/`로 복사한다(gitignore).
+
+직접 지웠다면 `pnpm presentation:prepare`로 다시 만든다.
+
 ### Dev
 
 ```shell
