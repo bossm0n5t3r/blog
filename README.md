@@ -14,6 +14,8 @@
 hugo new posts/new-post.md
 ```
 
+새 글의 front matter에는 `toc = true`가 자동으로 추가된다. 글 상단의 목차를 숨기려면 `toc = false`로 변경한다. `toc`를 생략해도 목차는 표시된다.
+
 ### Summaries
 
 ```shell

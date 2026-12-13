@@ -17,7 +17,7 @@
   {{ if $presentation }}{{ partial "presentation/button.html" . }}{{ end }}
   {{ partial "ai-summary.html" . }}
 
-  {{ .TableOfContents }}
+  {{ if ne .Params.toc false }}{{ .TableOfContents }}{{ end }}
   {{ if $presentation }}
     {{ $css := resources.Get "presentation/presentation.css" | minify | fingerprint }}
     <span
