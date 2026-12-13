@@ -1,9 +1,11 @@
 +++
 date = 2026-12-01T00:00:00+09:00
+lastmod = 2026-12-13
 title = "Agentic AI의 인증과 인가: OAuth 2.0에서 Human-in-the-Loop까지"
 authors = ["Ji-Hoon Kim"]
 tags = ["Agentic AI", "Security", "OAuth", "OIDC", "MCP", "Authorization"]
 presentation = true
+toc = false
 +++
 
 ## 개요
