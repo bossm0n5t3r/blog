@@ -31,4 +31,4 @@ categories = ["Software Engineering"]
 - 오히려 AI가 제공하는 강력한 생산성에 취해 소프트웨어 엔지니어링의 본질을 잊어서는 안 된다는 의미로 이해했다.
 - AI 시대에는 장인정신의 의미도 달라지겠지만, 개발자가 직접 판단하고 검증하며 피드백을 통해 반복적으로 개선하는 과정은 여전히 중요하다.
 - 이러한 생각은 과거에 작성했던 AI 활용에 대한 글과도 일맥상통한다고 느꼈다.
-  - [나는 AI를 어떻게 쓰고 있는가](https://blog.m0n5t3r.com/posts/how-i-use-ai/#ai-%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C)
+  - [나는 AI를 어떻게 쓰고 있는가](https://blog.m0n5t3r.com/posts/how-i-use-ai/)
