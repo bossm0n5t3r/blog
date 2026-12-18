@@ -6,6 +6,7 @@ authors = ["Ji-Hoon Kim"]
 tags = ["AI", "Productivity", "Workflow"]
 categories = ["AI"]
 series = ["나는 AI를 어떻게 쓰고 있는가"]
+series_weight = 1
 not-by-ai = true
 +++
 

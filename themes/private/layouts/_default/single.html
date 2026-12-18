@@ -15,6 +15,7 @@
     >
   {{ end }}
   {{ if $presentation }}{{ partial "presentation/button.html" . }}{{ end }}
+  {{ partial "posts/series.html" . }}
   {{ partial "ai-summary.html" . }}
 
   {{ if ne .Params.toc false }}{{ .TableOfContents }}{{ end }}

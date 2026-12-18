@@ -1,0 +1,28 @@
+{{ with .GetTerms "series" }}
+  <nav class="post-series" aria-label="Series" data-pagefind-ignore>
+    {{ range . }}
+      {{ $count := len .Pages }}
+      {{ if eq $count 1 }}
+        <div>Series: <a href="{{ .RelPermalink }}">{{ .Title }}</a></div>
+      {{ else }}
+        <details {{ if le $count 5 }}open{{ end }}>
+          <summary>
+            Series:
+            <a href="{{ .RelPermalink }}">{{ .Title }}</a> ({{ $count }})
+          </summary>
+          <ul>
+            {{ range .Pages }}
+              <li>
+                {{ if .Eq $ }}
+                  <strong aria-current="page">{{ .Title }}</strong>
+                {{ else }}
+                  <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                {{ end }}
+              </li>
+            {{ end }}
+          </ul>
+        </details>
+      {{ end }}
+    {{ end }}
+  </nav>
+{{ end }}

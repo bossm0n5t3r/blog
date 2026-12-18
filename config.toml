@@ -69,18 +69,24 @@ url = "/tags/"
 weight = 3
 
 [[menu.main]]
-name = "Projects"
+identifier = "series"
+name = "Series"
+url = "/series/"
 weight = 4
+
+[[menu.main]]
+name = "Projects"
+weight = 5
 url = "projects/"
 
 [[menu.main]]
 name = "Books"
-weight = 5
+weight = 6
 url = "books/"
 
 [[menu.main]]
 name = "About"
-weight = 6
+weight = 7
 url = "about/"
 
 [[menu.footer]]
