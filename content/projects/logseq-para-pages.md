@@ -5,7 +5,6 @@ title = "Logseq PARA Pages: Logseq에서 PARA 페이지를 빠르게 만드는 �
 authors = ["Ji-Hoon Kim"]
 tags = ["Logseq", "PARA", "Plugin", "Productivity", "TypeScript"]
 categories = ["Projects"]
-series = ["Logseq Plugins"]
 +++
 
 Logseq를 오래 쓰다 보면 페이지가 점점 많아진다.

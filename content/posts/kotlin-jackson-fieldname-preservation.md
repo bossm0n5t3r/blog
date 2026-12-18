@@ -4,7 +4,6 @@ title = "Kotlin 에서 Jackson 필드명 보존하기"
 authors = ["Ji-Hoon Kim"]
 tags = ["Kotlin", "jackson", "jackson-module-kotlin", "serialization", "JSON"]
 categories = ["Kotlin", "Jackson", "Serialization"]
-series = ["Serialization"]
 +++
 
 ![](/images/logos/kotlin-logo.png)

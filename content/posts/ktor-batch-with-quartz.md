@@ -4,7 +4,6 @@ title = "Ktor에서 Quartz scheduler 로 배치 작업 구현하기: 실전 가�
 authors = ["Ji-Hoon Kim"]
 tags = ["ktor", "batch", "quartz"]
 categories = ["ktor", "batch", "quartz"]
-series = ["ktor", "batch", "quartz"]
 +++
 
 ![](/images/logos/ktor-logo-for-light.svg)

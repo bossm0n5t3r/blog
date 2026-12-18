@@ -4,7 +4,6 @@ title = "Kind에서 로컬 Docker 이미지를 사용하는 방법 완벽 정리
 authors = ["Ji-Hoon Kim"]
 tags = ["Docker", "kubernetes", "k8s", "kind"]
 categories = ["Docker", "kubernetes", "k8s", "kind"]
-series = ["kind"]
 +++
 
 ![](/images/logos/kind.svg)

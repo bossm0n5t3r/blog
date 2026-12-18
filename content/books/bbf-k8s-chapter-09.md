@@ -4,7 +4,8 @@ title = "[그림과 실습으로 배우는 쿠버네티스 입문] 9장. 쿠버�
 authors = ["Ji-Hoon Kim"]
 tags = ["k8s", "kubernetes"]
 categories = ["k8s", "kubernetes"]
-series = ["k8s", "kubernetes"]
+series = ["그림과 실습으로 배우는 쿠버네티스 입문"]
+series_weight = 9
 +++
 
 ![cover.jpg](/images/books/bbf-k8s/cover.jpg)

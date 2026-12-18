@@ -5,7 +5,6 @@ title = "Gradle Version Catalog 이해하기: 의존성 관리부터 팀 운영�
 authors = ["Ji-Hoon Kim"]
 tags = ["gradle", "version-catalog", "dependency-management", "build"]
 categories = ["gradle", "version-catalog", "dependency-management", "build"]
-series = ["gradle"]
 +++
 
 ![](/images/logos/LOGO-GRADLE.png)

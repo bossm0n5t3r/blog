@@ -4,7 +4,7 @@ title = "Koog 라이브러리로 MCP 서버 연결하기: Kotlin 기반 AI 에�
 authors = ["Ji-Hoon Kim"]
 tags = ["Kotlin", "koog", "mcp"]
 categories = ["Kotlin", "koog", "mcp"]
-series = ["kotlin", "koog", "mcp"]
+series = ["kotlin"]
 +++
 
 ![](/images/logos/kotlin-logo.png)

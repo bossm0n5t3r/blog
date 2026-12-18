@@ -4,7 +4,7 @@ title = "JVM 예외 처리 최적화: 스택 트레이스 비용 줄이기"
 authors = ["Ji-Hoon Kim"]
 tags = ["JVM", "Kotlin", "Exception", "Optimization"]
 categories = ["JVM", "Kotlin", "Exception", "Optimization"]
-series = ["JVM", "Kotlin", "Exception", "Optimization"]
+series = ["Kotlin"]
 +++
 
 ## Introduction

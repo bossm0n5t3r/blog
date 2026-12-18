@@ -4,7 +4,7 @@ title = "Dispatchers.IO 하드코딩된 코루틴 테스트: Kotlin 비동기 �
 authors = ["Ji-Hoon Kim"]
 tags = ["Kotlin", "Coroutine", "Testing"]
 categories = ["Kotlin", "Coroutine", "Testing"]
-series = ["Kotlin", "Coroutine", "Testing"]
+series = ["Kotlin", "Testing"]
 +++
 
 ![](/images/logos/kotlin-logo.png)

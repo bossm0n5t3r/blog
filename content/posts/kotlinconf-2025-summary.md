@@ -4,7 +4,7 @@ title = "KotlinConf 2025 키노트 주요 발표 내용 총정리"
 authors = ["Ji-Hoon Kim"]
 tags = ["Kotlin", "kotlinconf", "2025", "keynote", "summary"]
 categories = ["Kotlin", "kotlinconf", "2025", "keynote", "summary"]
-series = ["kotlin", "kotlinconf", "2025", "keynote", "summary"]
+series = ["kotlin"]
 +++
 
 ![](/images/logos/kotlin-logo.png)

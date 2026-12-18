@@ -4,7 +4,7 @@ title = "[Docker 🐳] Colima 로 Docker Desktop 대체하기"
 authors = ["Ji-Hoon Kim"]
 tags = ["Docker", "colima"]
 categories = ["Docker", "colima"]
-series = ["Docker", "colima"]
+series = ["Docker"]
 +++
 
 ![colima](https://raw.githubusercontent.com/abiosoft/colima/refs/heads/main/colima.png)

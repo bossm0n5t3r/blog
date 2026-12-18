@@ -4,7 +4,6 @@ title = "Linux 에서 jEnv 설정"
 authors = ["Ji-Hoon Kim"]
 tags = ["jenv", "jdk", "linux"]
 categories = ["jenv", "jdk", "linux"]
-series = ["linux"]
 +++
 
 ## Introduction

@@ -4,7 +4,7 @@ title = "How to Run Benchmarks with kotlinx.benchmark"
 authors = ["Ji-Hoon Kim"]
 tags = ["Kotlin", "benchmark"]
 categories = ["Kotlin", "benchmark"]
-series = ["kotlin", "benchmark"]
+series = ["kotlin"]
 +++
 
 ![](/images/logos/kotlin-logo.png)

@@ -5,7 +5,6 @@ title = "KotlinLLM Playground 만들기: asLlm()과 mockLlm() 실험해보기"
 authors = ["Ji-Hoon Kim"]
 tags = ["Kotlin", "KotlinLLM", "LLM", "JetBrains", "Playground"]
 categories = ["Kotlin"]
-series = ["KotlinLLM Playground"]
 not-by-ai = true
 +++
 

@@ -4,7 +4,6 @@ title = "[Paper] Your Server as a Function"
 authors = ["Ji-Hoon Kim"]
 tags = ["paper", "asynchronous", "serverless"]
 categories = ["paper", "asynchronous", "serverless"]
-series = ["paper", "asynchronous", "serverless"]
 +++
 
 ## 개요

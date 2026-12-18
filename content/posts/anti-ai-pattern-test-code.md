@@ -4,7 +4,7 @@ title = "안티 AI 사용 패턴: 테스트 코드 작성"
 authors = ["Ji-Hoon Kim"]
 tags = ["AI", "Testing", "TDD"]
 categories = ["AI", "Testing", "TDD"]
-series = ["AI", "Testing", "TDD"]
+series = ["Testing"]
 +++
 
 ## 들어가며
