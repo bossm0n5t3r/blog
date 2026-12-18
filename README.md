@@ -42,6 +42,11 @@ FORCE_SUMMARY=1 pnpm summary
 OPENAI_API_KEY=sk-...
 ```
 
+### Not By AI
+
+front matter에 `not-by-ai = true`를 추가하면 본문 상단에 [Not By AI](https://notbyai.fyi/) 배지가 표시된다.
+기본값은 `false`이며, 설정을 생략하면 배지가 표시되지 않는다.
+
 ### Presentation
 
 front matter에 `presentation = true`를 추가하면 해당 글을 `reveal.js` 발표 화면으로 볼 수 있다.

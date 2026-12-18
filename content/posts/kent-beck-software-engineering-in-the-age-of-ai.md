@@ -4,9 +4,8 @@ title = "Kent Beck의 'Software Engineering in the Age of AI'를 보고"
 authors = ["Ji-Hoon Kim"]
 tags = ["AI", "Software Engineering", "Kent Beck", "Software Craftsmanship", "Feedback Loop"]
 categories = ["Software Engineering"]
+not-by-ai = true
 +++
-
-[![](/images/Written-By-a-Human-Not-By-AI-Badge-white.svg)](https://notbyai.fyi/)
 
 - [Kent Beck: Software Engineering in the Age of AI | Prodacity 2026](https://www.youtube.com/watch?v=F8fBgDCf2Y4)
 - 회사 팀원이 슬랙에 공유해 준 영상인데, 인상 깊어서 후기를 남기고자 한다.

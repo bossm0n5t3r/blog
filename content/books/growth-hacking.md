@@ -3,9 +3,8 @@ date = 2026-09-18T21:00:00+09:00
 title = "\"그로스 해킹: 데이터로 증명하는 성장의 공식\"을 읽고"
 authors = ["Ji-Hoon Kim"]
 tags = ["growth-hacking", "marketing"]
+not-by-ai = true
 +++
-
-[![](/images/Written-By-a-Human-Not-By-AI-Badge-white.svg)](https://notbyai.fyi/)
 
 ![cover.jpg](/images/books/growth-hacking/cover.jpg)
 

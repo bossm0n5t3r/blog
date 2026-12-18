@@ -6,9 +6,8 @@ authors = ["Ji-Hoon Kim"]
 tags = ["Kotlin", "KotlinLLM", "LLM", "JetBrains", "Playground"]
 categories = ["Kotlin"]
 series = ["KotlinLLM Playground"]
+not-by-ai = true
 +++
-
-[![](/images/Written-By-a-Human-Not-By-AI-Badge-white.svg)](https://notbyai.fyi/)
 
 ## 들어가며
 

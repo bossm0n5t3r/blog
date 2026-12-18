@@ -6,9 +6,8 @@ authors = ["Ji-Hoon Kim"]
 tags = ["AI", "Productivity", "Workflow"]
 categories = ["AI"]
 series = ["나는 AI를 어떻게 쓰고 있는가"]
+not-by-ai = true
 +++
-
-[![](/images/Written-By-a-Human-Not-By-AI-Badge-white.svg)](https://notbyai.fyi/)
 
 ## 들어가며
 

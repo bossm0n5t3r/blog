@@ -18,6 +18,16 @@
   {{ partial "ai-summary.html" . }}
 
   {{ if ne .Params.toc false }}{{ .TableOfContents }}{{ end }}
+  {{ if eq (index .Params "not-by-ai") true }}
+    <figure>
+      <a href="https://notbyai.fyi/">
+        <img
+          src="/images/Written-By-a-Human-Not-By-AI-Badge-white.svg"
+          alt="Written by a Human, Not by AI"
+        />
+      </a>
+    </figure>
+  {{ end }}
   {{ if $presentation }}
     {{ $css := resources.Get "presentation/presentation.css" | minify | fingerprint }}
     <span
