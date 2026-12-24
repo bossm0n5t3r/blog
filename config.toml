@@ -3,14 +3,8 @@ theme = "private"
 locale = "en"
 baseURL = "https://blog.m0n5t3r.com/"
 
-pagination.pagerSize = 20
-
 [params]
 author = "Ji-Hoon Kim"
-info = "Mathematician and Software Engineer"
-description = "The archive that records everything"
-keywords = "blog,personal,mathematician,software-engineer,developer"
-avatarURL = "images/avatar.png"
 
 faviconSVG = "images/favicon/favicon.svg"
 favicon_32 = "images/favicon/favicon-32x32.png"
@@ -51,25 +45,21 @@ author = "authors"
 
 [menu]
 [[menu.main]]
-identifier = "posts"
 name = "Posts"
 url = "/posts/"
 weight = 1
 
 [[menu.main]]
-identifier = "categories"
 name = "Categories"
 url = "/categories/"
 weight = 2
 
 [[menu.main]]
-identifier = "tags"
 name = "Tags"
 url = "/tags/"
 weight = 3
 
 [[menu.main]]
-identifier = "series"
 name = "Series"
 url = "/series/"
 weight = 4
