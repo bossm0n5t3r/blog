@@ -1,0 +1,37 @@
+{{- $source := .Inner -}}
+{{- if $source -}}
+  {{- /* Some Chroma lexers need the final newline to classify the last token. */ -}}
+  {{- $source = printf "%s\n" $source -}}
+{{- end -}}
+{{- $highlighted := highlight $source .Type .Options -}}
+{{- /* Match only the bare line numbers emitted without a line anchor prefix. */ -}}
+{{- $highlighted = replaceRE `(id="|href="#)([0-9]+)"` (printf "${1}hl-%d-${2}\"" .Ordinal) $highlighted -}}
+{{- if .Attributes -}}
+  {{- $native := transform.HighlightCodeBlock . -}}
+  {{- range findRE `^<div class="highlight[ "][^>]*>` $native.Wrapped 1 -}}
+    {{- $highlighted = replace $highlighted `<div class="highlight">` . 1 -}}
+  {{- end -}}
+{{- end -}}
+{{- /* In table mode the last code element contains the source, after the line numbers. */ -}}
+{{- $code := index (last 1 (findRE `<code\b[^>]*>[\s\S]*?</code>` $highlighted)) 0 -}}
+{{- $out := slice -}}
+{{- range $token := findRE `<[^>]+>|[^<]+` $code -}}
+  {{- if hasPrefix $token "<" -}}
+    {{- $out = $out | append $token -}}
+  {{- else -}}
+    {{- range $chunk := findRE ` +|\t|[^ \t]+` $token -}}
+      {{- if hasPrefix $chunk " " -}}
+        {{- if eq (len $chunk) 1 -}}
+          {{- $out = $out | append `<span class="ws-space"> </span>` -}}
+        {{- else -}}
+          {{- $out = $out | append (printf `<span class="ws-space" data-ws="%s">%s</span>` (replace $chunk " " "·") $chunk) -}}
+        {{- end -}}
+      {{- else if eq $chunk "\t" -}}
+        {{- $out = $out | append "<span class=\"ws-tab\">\t</span>" -}}
+      {{- else -}}
+        {{- $out = $out | append $chunk -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- replace $highlighted $code (delimit $out "") 1 | safeHTML -}}

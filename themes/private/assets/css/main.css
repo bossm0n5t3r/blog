@@ -135,6 +135,44 @@ pre > code:not([class]) {
   padding: inherit;
 }
 
+.highlight .ws-space,
+.highlight .ws-tab,
+pre > code .ws-space,
+pre > code .ws-tab {
+  position: relative;
+}
+
+.highlight .ws-space::before,
+.highlight .ws-tab::before,
+pre > code .ws-space::before,
+pre > code .ws-tab::before {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: currentColor;
+  opacity: 0.35;
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.highlight .ws-space::before,
+pre > code .ws-space::before {
+  content: '·';
+}
+
+.highlight .ws-space[data-ws]::before,
+pre > code .ws-space[data-ws]::before {
+  content: attr(data-ws);
+}
+
+.highlight .ws-tab::before,
+pre > code .ws-tab::before {
+  content: '→';
+}
+
 li {
   margin: 0.35rem 0;
 }
