@@ -89,6 +89,10 @@ name = "LinkedIn"
 url = "https://www.linkedin.com/in/zhoon-kim/"
 weight = 2
 
+[[menu.footer]]
+name = "Open to work"
+url = "https://cv.m0n5t3r.com/"
+weight = 3
 
 [markup.highlight]
 anchorLineNos = true

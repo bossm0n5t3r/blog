@@ -19,6 +19,17 @@ title = "LinkedIn"
 url = "https://www.linkedin.com/in/zhoon-kim/"
 
 [[entries.entries]]
+title = "Open to work"
+
+[[entries.entries.entries]]
+title = "CV"
+url = "https://cv.m0n5t3r.com/"
+
+[[entries.entries.entries]]
+title = "Portfolio"
+url = "https://cv.m0n5t3r.com/portfolio"
+
+[[entries.entries]]
 title = "About"
 url = "about"
 
